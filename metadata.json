@@ -1,0 +1,6 @@
+{
+  "name": "NeuroForge AI",
+  "description": "Premium AI SaaS platform for content generation, coding assistance, and intelligent chat using state-of-the-art free AI models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Content Generation", "Code Studio", "Real-time Chat", "Credit System"]
+}
